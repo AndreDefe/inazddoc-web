@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <!-- stylized d / speech-bubble mark -->
+  <path d="M168 18 L152 48 C176 62 188 88 188 118 C188 168 148 208 100 208 C52 208 12 168 12 118 C12 68 52 28 100 28 C118 28 134 33 148 42 L168 18 Z" fill="#2a2a2a"/>
+  <circle cx="100" cy="118" r="52" fill="#fff"/>
+  <circle cx="100" cy="118" r="28" fill="#c40526"/>
+</svg>

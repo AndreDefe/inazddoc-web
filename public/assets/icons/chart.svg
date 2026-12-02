@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#c40526" stroke-linecap="round" stroke-linejoin="round" id="Chart-Column-Big--Streamline-Lucide">
+  <desc>
+    Chart Column Big Streamline Icon: https://streamlinehq.com
+  </desc>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" stroke-width="1"></path>
+  <path d="M16 5h2s1 0 1 1v10s0 1 -1 1h-2s-1 0 -1 -1V6s0 -1 1 -1" stroke-width="1"></path>
+  <path d="M8 8h2s1 0 1 1v7s0 1 -1 1H8s-1 0 -1 -1V9s0 -1 1 -1" stroke-width="1"></path>
+</svg>
