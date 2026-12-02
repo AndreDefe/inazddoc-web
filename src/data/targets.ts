@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export type TargetNeed = {
   label: string;
   solutionLabel: string;
@@ -201,11 +202,11 @@ export const HOME_STATS = [
 ] as const;
 
 export const HOME_CLIENTS = [
-  { name: "Cliente 1", src: "/assets/certs/agid.png" },
-  { name: "Cliente 2", src: "/assets/certs/iso9001.png" },
-  { name: "Cliente 3", src: "/assets/certs/iso27001.png" },
-  { name: "Cliente 4", src: "/assets/certs/iso37001.png" },
-  { name: "Cliente 5", src: "/assets/certs/anorc.png" },
+  { name: "Cliente 1", src: asset("/assets/certs/agid.png") },
+  { name: "Cliente 2", src: asset("/assets/certs/iso9001.png") },
+  { name: "Cliente 3", src: asset("/assets/certs/iso27001.png") },
+  { name: "Cliente 4", src: asset("/assets/certs/iso37001.png") },
+  { name: "Cliente 5", src: asset("/assets/certs/anorc.png") },
 ] as const;
 
 export const HOME_RESOURCES = [

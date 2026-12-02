@@ -1,4 +1,5 @@
 import { Reveal } from "@/components/Reveal";
+import { asset } from "@/lib/asset";
 
 type Props = {
   kicker?: string;
@@ -13,7 +14,7 @@ export function PageBanner({ kicker, title, lead }: Props) {
         className="absolute inset-0 bg-cover bg-center opacity-40"
         style={{
           backgroundImage:
-            "url(/assets/slider/ddocsign-slider.jpg)",
+            `url(${asset("/assets/slider/ddocsign-slider.jpg")})`,
         }}
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/55 to-black/70" />

@@ -1,4 +1,5 @@
 import { TARGETS } from "./targets";
+import { asset } from "@/lib/asset";
 
 export type NavChild = {
   label: string;
@@ -37,7 +38,7 @@ export const NAV: NavItem[] = [
       {
         label: "DDocuments",
         path: "/gestione-documenti-digitali/fatturazione-elettronica-sdi/",
-        logo: "/assets/logos/LogoINAZ_Ddocuments.png",
+        logo: asset("/assets/logos/LogoINAZ_Ddocuments.png"),
         children: [
           {
             label: "DDocuments / Fatturazione elettronica SDI",
@@ -57,7 +58,7 @@ export const NAV: NavItem[] = [
       {
         label: "DDocSign",
         path: "/gestione-documenti-digitali/ddocsign-firma-grafometrica/",
-        logo: "/assets/logos/INAZ_DDocSign.png",
+        logo: asset("/assets/logos/INAZ_DDocSign.png"),
         children: [
           {
             label: "DDocSign / Firma Grafometrica",
@@ -81,7 +82,7 @@ export const NAV: NavItem[] = [
       {
         label: "DDocArchive",
         path: "/gestione-documenti-digitali/conservazione-digitale-a-norma/",
-        logo: "/assets/logos/INAZ_DDocArchive.png",
+        logo: asset("/assets/logos/INAZ_DDocArchive.png"),
         children: [
           {
             label:
@@ -97,12 +98,12 @@ export const NAV: NavItem[] = [
       {
         label: "DDocWorkflow",
         path: "/gestione-documenti-digitali/workflow-documentale-aziendale/",
-        logo: "/assets/logos/INAZ_DDocWorkflow.png",
+        logo: asset("/assets/logos/INAZ_DDocWorkflow.png"),
       },
       {
         label: "DDocMessage",
         path: "/gestione-documenti-digitali/integrazione-pec-gestionale-erp/",
-        logo: "/assets/logos/INAZ_DDocMessage.png",
+        logo: asset("/assets/logos/INAZ_DDocMessage.png"),
         children: [
           {
             label: "DDocMessage / Integrazione PEC al gestionale/ERP",

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Reveal } from "@/components/Reveal";
+import { asset } from "@/lib/asset";
 
 const HIGHLIGHTS = [
   { value: "30+", label: "anni di esperienza" },
@@ -71,7 +72,7 @@ export function AboutSection() {
             <figure className="relative overflow-hidden rounded-2xl bg-[#f3f0ee]">
               <div className="aspect-[4/3] w-full overflow-hidden lg:aspect-[5/4]">
                 <img
-                  src="/assets/hero/inaz-hero.jpg"
+                  src={asset("/assets/hero/inaz-hero.jpg")}
                   alt="Team e sede INAZ DDoc"
                   className="h-full w-full scale-125 object-cover object-center"
                 />

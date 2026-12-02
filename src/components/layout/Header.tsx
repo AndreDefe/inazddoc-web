@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import clsx from "clsx";
 import { NAV, type NavChild, type NavItem } from "@/data/nav";
+import { asset } from "@/lib/asset";
 
 function PhoneIcon({ className }: { className?: string }) {
   return (
@@ -252,7 +253,7 @@ export function Header() {
       <div className="relative mx-auto flex h-[4.75rem] max-w-7xl items-center justify-between gap-4 px-6 md:h-[5rem] md:px-8 lg:gap-6 lg:px-10 xl:px-12">
         <Link to="/" className="shrink-0" onClick={() => setOpen(false)}>
           <img
-            src="/assets/logos/LogoINAZ_Ddoc_officials.png"
+            src={asset("/assets/logos/LogoINAZ_Ddoc_officials.png")}
             alt="INAZ DDoc"
             width={210}
             height={42}
